@@ -1,0 +1,17 @@
+{
+  "name": "collaborative-editor-server",
+  "version": "1.0.0",
+  "description": "WebSocket server for CRDT collaborative text editor",
+  "main": "websocket-server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node websocket-server.js",
+    "dev": "node --watch websocket-server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "uuid": "^11.1.0",
+    "ws": "^8.18.1"
+  }
+}
